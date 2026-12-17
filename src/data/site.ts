@@ -46,6 +46,10 @@ export const contacts: Array<{ label: string; url: string }> = [
 export const news: Array<{ date: string; html: string }> = [
   {
     date: 'Dec 2026',
+    html: 'One paper (<em>BLOC</em>) accepted at <strong>ICLR 2027</strong>.',
+  },
+  {
+    date: 'Dec 2026',
     html: 'One paper (<em>LLaVO</em>) accepted by <strong>IEEE Transactions on Image Processing</strong>.',
   },
   {
